@@ -1,0 +1,8 @@
+{"formato":"hmath 1","eq":16,"txt":12,"gap":0,"fmt":0,"items":[
+ {"t":"texto","text":"Viga simplemente apoyada","titulo":true},
+ {"t":"texto","text":"Datos en kN y m:","titulo":false},
+ {"t":"eq","codigo":"w = 30\nL = 20\nE = 200000000\nI = 0.004","modo":0},
+ {"t":"texto","text":"La flecha máxima está en el centro:","titulo":false},
+ {"t":"eq","codigo":"δ = 5*w*L^4/(384*E*I)\nδ","modo":0},
+ {"t":"eq","codigo":"fplot(w*x*(L - x)/2, [0, 20])","modo":0}
+]}

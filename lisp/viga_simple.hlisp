@@ -1,0 +1,10 @@
+#numerico
+#: Viga simplemente apoyada, carga uniforme. Datos en kN y m
+w = 30
+L = 20
+E = 200000000
+I = 0.004
+#: Momento máximo en el centro
+M = w * L^2 / 8
+#: Flecha máxima en el centro
+d = 5 * w * L^4 / (384 * E * I)
